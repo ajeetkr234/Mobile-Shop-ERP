@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mobile Shop Landing Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- Header -->
+<header class="header">
+<h1 class="fade-in">📱 Mobile World</h1>
+<p class="fade-in">Sales & Stock Management System</p>
+</header>
+
+
+<!-- Form Section -->
+<section class="form-section slide-up">
+<h2>Add Mobile Sale / Stock</h2>
+
+
+<input type="text" id="brand" placeholder="Brand Name (Samsung, Apple)">
+<input type="number" id="sold" placeholder="Sold Quantity">
+<input type="number" id="stock" placeholder="Total Stock">
+
+
+<button onclick="addRecord()">Save Record</button>
+</section>
+<!-- Table Section -->
+<section class="table-section zoom-in">
+<h2>Mobile Inventory</h2>
+<table>
+<thead>
+<tr>
+<th>Brand</th>
+<th>Sold</th>
+<th>Stock</th>
+<th>Available</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="tableBody"></tbody>
+</table>
+<div class="summary">
+<h3>Total Summary</h3>
+<p><b>Total Sold:</b> <span id="totalSold">0</span></p>
+<p><b>Total Stock:</b> <span id="totalStock">0</span></p>
+</div>
+</table>
+</section>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
